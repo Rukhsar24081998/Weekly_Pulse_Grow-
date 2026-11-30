@@ -11,16 +11,16 @@
   },
   "phases_dir": "phases/phase-3",
   "reviews": {
-    "total": 2275,
-    "app_store": 214,
-    "play_store": 2061,
+    "total": 2083,
+    "app_store": 105,
+    "play_store": 1978,
     "window": {
-      "start": "2026-08-31",
-      "end": "2026-11-23"
+      "start": "2026-09-07",
+      "end": "2026-11-30"
     }
   },
   "pulse_summary": {
-    "week_ending": "2026-11-23",
+    "week_ending": "2026-11-30",
     "word_count": 239,
     "validation_passed": true
   }
