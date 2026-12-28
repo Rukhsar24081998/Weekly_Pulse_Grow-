@@ -1,11 +1,11 @@
 {
   "pulse": {
     "product": "Groww App",
-    "week_ending": "2026-12-21",
+    "week_ending": "2026-12-28",
     "review_window_weeks": 12,
-    "window_start": "2026-09-28",
-    "window_end": "2026-12-21",
-    "total_reviews": 1832,
+    "window_start": "2026-10-05",
+    "window_end": "2026-12-28",
+    "total_reviews": 1945,
     "sample_size": 1000,
     "top_themes": [
       {
@@ -13,24 +13,24 @@
         "theme_id": "performance",
         "label": "App performance, bugs & crashes",
         "summary": "Mixed sentiment \u2014 recurring friction across user sessions.",
-        "review_count": 625,
-        "avg_rating": 3.42
+        "review_count": 632,
+        "avg_rating": 3.3
       },
       {
         "rank": 2,
         "theme_id": "discovery",
         "label": "Search, explore & investing features",
         "summary": "Mixed sentiment \u2014 recurring friction across user sessions.",
-        "review_count": 208,
-        "avg_rating": 3.6
+        "review_count": 198,
+        "avg_rating": 3.42
       },
       {
         "rank": 3,
         "theme_id": "statements",
         "label": "Portfolio, statements & reports",
         "summary": "Low ratings \u2014 reliability and correctness concerns dominate feedback.",
-        "review_count": 88,
-        "avg_rating": 2.4
+        "review_count": 93,
+        "avg_rating": 2.45
       }
     ],
     "quotes": [
@@ -42,9 +42,9 @@
       },
       {
         "theme_id": "discovery",
-        "text": "This app is a joke. It's constantly unresponsive to the point where you cannot even navigate anything. Such incompetent service. Every\u2026",
+        "text": "Why do you want to put f&o and loan as a prominent tab in between stocks and mutual funds? Dirty tricks\u2026",
         "rating": 1,
-        "store": "play_store"
+        "store": "app_store"
       },
       {
         "theme_id": "statements",
@@ -67,20 +67,20 @@
       {
         "theme_id": "statements",
         "action": "Add in-app tax statement and P&L download status tracker",
-        "rationale": "59% negative; portfolio report issues drive strong negative sentiment"
+        "rationale": "57% negative; portfolio report issues drive strong negative sentiment"
       }
     ],
     "word_count": 238,
     "validation_passed": true,
     "validation_errors": [],
-    "markdown": "# Groww App \u2014 Weekly Pulse\n\n**Week ending 21 Dec 2026** \u00b7 12-week window (28 Sep 2026 \u2013 21 Dec 2026) \u00b7 **1,000** reviews sampled from **1,832**\n\n## Top themes\n\n**1. App performance, bugs & crashes**\n625 reviews \u00b7 3.4\u2605 avg \u00b7 mixed sentiment\nMixed sentiment \u2014 recurring friction across user sessions.\n\n**2. Search, explore & investing features**\n208 reviews \u00b7 3.6\u2605 avg \u00b7 mixed sentiment\nMixed sentiment \u2014 recurring friction across user sessions.\n\n**3. Portfolio, statements & reports**\n88 reviews \u00b7 2.4\u2605 avg \u00b7 low ratings\nLow ratings \u2014 reliability and correctness concerns dominate feedback.\n\n## User quotes\n\n**1\u2605 \u00b7 Play Store**\n> worst experience, When we click on exit during scalping, it won't exit immediately. Means once you exit it to exit completely\u2026\n\n**1\u2605 \u00b7 Play Store**\n> This app is a joke. It's constantly unresponsive to the point where you cannot even navigate anything. Such incompetent service. Every\u2026\n\n**1\u2605 \u00b7 Play Store**\n> very bad app I'm don't recommend this app aapka pura rupees hold kar dega aap daily loss me jaoge or apna\u2026\n\n## Recommended actions\n\n1. **Investigate app hangs and latency during market hours** \u2014 High volume of lag and crash reports during trading sessions\n2. **Fix F&O and options chain order execution issues** \u2014 Users report broken trading features and chart failures\n3. **Add in-app tax statement and P&L download status tracker** \u2014 59% negative; portfolio report issues drive strong negative sentiment\n",
-    "generated_at": "2026-12-21T10:58:30.472240+00:00",
+    "markdown": "# Groww App \u2014 Weekly Pulse\n\n**Week ending 28 Dec 2026** \u00b7 12-week window (05 Oct 2026 \u2013 28 Dec 2026) \u00b7 **1,000** reviews sampled from **1,945**\n\n## Top themes\n\n**1. App performance, bugs & crashes**\n632 reviews \u00b7 3.3\u2605 avg \u00b7 mixed sentiment\nMixed sentiment \u2014 recurring friction across user sessions.\n\n**2. Search, explore & investing features**\n198 reviews \u00b7 3.4\u2605 avg \u00b7 mixed sentiment\nMixed sentiment \u2014 recurring friction across user sessions.\n\n**3. Portfolio, statements & reports**\n93 reviews \u00b7 2.5\u2605 avg \u00b7 low ratings\nLow ratings \u2014 reliability and correctness concerns dominate feedback.\n\n## User quotes\n\n**1\u2605 \u00b7 Play Store**\n> worst experience, When we click on exit during scalping, it won't exit immediately. Means once you exit it to exit completely\u2026\n\n**1\u2605 \u00b7 App Store**\n> Why do you want to put f&o and loan as a prominent tab in between stocks and mutual funds? Dirty tricks\u2026\n\n**1\u2605 \u00b7 Play Store**\n> very bad app I'm don't recommend this app aapka pura rupees hold kar dega aap daily loss me jaoge or apna\u2026\n\n## Recommended actions\n\n1. **Investigate app hangs and latency during market hours** \u2014 High volume of lag and crash reports during trading sessions\n2. **Fix F&O and options chain order execution issues** \u2014 Users report broken trading features and chart failures\n3. **Add in-app tax statement and P&L download status tracker** \u2014 57% negative; portfolio report issues drive strong negative sentiment\n",
+    "generated_at": "2026-12-28T12:01:16.599243+00:00",
     "source": {
       "themes_path": "/home/runner/work/Weekly_Pulse_Grow-/Weekly_Pulse_Grow-/phases/phase-2/themes.json",
       "reviews_path": "/home/runner/work/Weekly_Pulse_Grow-/Weekly_Pulse_Grow-/phases/phase-1/reviews.json"
     }
   },
-  "markdown": "# Groww App \u2014 Weekly Pulse\n\n**Week ending 21 Dec 2026** \u00b7 12-week window (28 Sep 2026 \u2013 21 Dec 2026) \u00b7 **1,000** reviews sampled from **1,832**\n\n## Top themes\n\n**1. App performance, bugs & crashes**\n625 reviews \u00b7 3.4\u2605 avg \u00b7 mixed sentiment\nMixed sentiment \u2014 recurring friction across user sessions.\n\n**2. Search, explore & investing features**\n208 reviews \u00b7 3.6\u2605 avg \u00b7 mixed sentiment\nMixed sentiment \u2014 recurring friction across user sessions.\n\n**3. Portfolio, statements & reports**\n88 reviews \u00b7 2.4\u2605 avg \u00b7 low ratings\nLow ratings \u2014 reliability and correctness concerns dominate feedback.\n\n## User quotes\n\n**1\u2605 \u00b7 Play Store**\n> worst experience, When we click on exit during scalping, it won't exit immediately. Means once you exit it to exit completely\u2026\n\n**1\u2605 \u00b7 Play Store**\n> This app is a joke. It's constantly unresponsive to the point where you cannot even navigate anything. Such incompetent service. Every\u2026\n\n**1\u2605 \u00b7 Play Store**\n> very bad app I'm don't recommend this app aapka pura rupees hold kar dega aap daily loss me jaoge or apna\u2026\n\n## Recommended actions\n\n1. **Investigate app hangs and latency during market hours** \u2014 High volume of lag and crash reports during trading sessions\n2. **Fix F&O and options chain order execution issues** \u2014 Users report broken trading features and chart failures\n3. **Add in-app tax statement and P&L download status tracker** \u2014 59% negative; portfolio report issues drive strong negative sentiment\n",
+  "markdown": "# Groww App \u2014 Weekly Pulse\n\n**Week ending 28 Dec 2026** \u00b7 12-week window (05 Oct 2026 \u2013 28 Dec 2026) \u00b7 **1,000** reviews sampled from **1,945**\n\n## Top themes\n\n**1. App performance, bugs & crashes**\n632 reviews \u00b7 3.3\u2605 avg \u00b7 mixed sentiment\nMixed sentiment \u2014 recurring friction across user sessions.\n\n**2. Search, explore & investing features**\n198 reviews \u00b7 3.4\u2605 avg \u00b7 mixed sentiment\nMixed sentiment \u2014 recurring friction across user sessions.\n\n**3. Portfolio, statements & reports**\n93 reviews \u00b7 2.5\u2605 avg \u00b7 low ratings\nLow ratings \u2014 reliability and correctness concerns dominate feedback.\n\n## User quotes\n\n**1\u2605 \u00b7 Play Store**\n> worst experience, When we click on exit during scalping, it won't exit immediately. Means once you exit it to exit completely\u2026\n\n**1\u2605 \u00b7 App Store**\n> Why do you want to put f&o and loan as a prominent tab in between stocks and mutual funds? Dirty tricks\u2026\n\n**1\u2605 \u00b7 Play Store**\n> very bad app I'm don't recommend this app aapka pura rupees hold kar dega aap daily loss me jaoge or apna\u2026\n\n## Recommended actions\n\n1. **Investigate app hangs and latency during market hours** \u2014 High volume of lag and crash reports during trading sessions\n2. **Fix F&O and options chain order execution issues** \u2014 Users report broken trading features and chart failures\n3. **Add in-app tax statement and P&L download status tracker** \u2014 57% negative; portfolio report issues drive strong negative sentiment\n",
   "paths": {
     "json": "phases/phase-3/pulse.json",
     "markdown": "phases/phase-3/pulse.md"
